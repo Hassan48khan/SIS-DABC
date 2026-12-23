@@ -1,0 +1,15 @@
+# dataset (download separately, see data/README.md)
+data/BUSI/
+
+# training outputs and weights
+outputs/
+*.pth
+*.pt
+*.npz
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.idea/
